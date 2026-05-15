@@ -1,59 +1,59 @@
-# LazydevWorld
+# LazyDev - The Easiest Resume Builder
+
+LazyDev is a professional resume builder designed for everyone. We believe that creating a high-quality, industry-standard resume shouldn't be expensive or complicated. 
+
+## 🚀 The Mission
+
+Even with powerful tools available today, many students, beginners, and individuals from various backgrounds still struggle to create professional resumes quickly. Many can't afford premium services or find existing tools too complex to navigate.
+
+**Our goal is to provide the fastest, most accessible platform where anyone can create an excellent resume in under 2 minutes by simply entering their data.**
+
+## ✨ Why LazyDev?
+
+- **Easy & No Headache**: Just fill in your details and download. No design skills required.
+- **Industry-Best Formats**: We handle the formatting and design so you don't have to.
+- **Fastest Creation**: Go from zero to a professional resume in less than 2 minutes.
+- **Completely Free**: Empowering those who can't afford to pay for resume builders.
+
+> **"You focus on your story, we handle the presentation at lightning speed."**
+
+## 🏁 Vision
+**Build. Share. Hired.**
+
+---
+
+## 🛠️ Development
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.0.6.
 
-## Development server
+### Getting Started
 
-To start a local development server, run:
+1. **Install dependencies**:
+   ```bash
+   npm install
+   ```
 
+2. **Start the development server**:
+   ```bash
+   ng serve
+   ```
+   Navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+
+### Building
+
+To build the project run:
 ```bash
-ng serve
+ng build
 ```
+The build artifacts will be stored in the `dist/` directory.
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+### Code Scaffolding
 
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
+To generate a new component, run:
 ```bash
 ng generate component component-name
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+## 📄 License
+This project is part of the LazyDev.World initiative.
 
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
